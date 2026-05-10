@@ -96,23 +96,6 @@ This project was heavily developed using vibe coding workflows and rapid AI-assi
 
 ---
 
-# ⚡ Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/tripwise.git
-
-# Navigate into the project
-cd tripwise
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
-```
-
----
 
 # 🤝 Contributing
 
